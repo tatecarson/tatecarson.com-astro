@@ -72,7 +72,7 @@ recordings also became the surround-sound piece [*Veins of the Earth*](/works/ve
 
 ### Video documentation
 
-<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1193058418" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Resonant Landscapes documentation"></iframe></div>
+<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1254806949" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Resonant Landscapes documentation"></iframe></div>
 
 ### Installation at Chatham University, 2026
 
