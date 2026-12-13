@@ -15,5 +15,5 @@ The piece unfolds slowly through geophony, wind and water, with biophony like bi
 
 ## Performances
 
-* Resonant Landscapes concert at The Brick House, Madison, SD, March 2024
+* Resonant Landscapes concert at The BrickHouse, Madison, SD, March 2024
 * New York City Electroacoustic Music Festival, June 2025.
